@@ -7,8 +7,8 @@ The API uses the [nmr-load-save](https://github.com/cheminfo/nmr-load-save) pack
 
 #### Production
 
-[https://nmrium.nmrxiv.org](https://nmrium.nmrxiv.org) (currently vPRE-RELEASE - v0.33.0)
+[nodejs.nmrxiv.org](https://nodejs.nmrxiv.org/)
 
 #### Development
 
-[https://nmriumdev.nmrxiv.org](https://nmriumdev.nmrxiv.org) (latest)
+[nodejsdev.nmrxiv.org](https://nodejsdev.nmrxiv.org/)
